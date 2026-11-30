@@ -1,31 +1,40 @@
 class Tapy < Formula
   desc "Universal zero-config Rust sidecar agent — tap into anything and talk to it"
   homepage "https://umairbaig8.github.io/tapy/"
-  version "0.1.0"
+  version "0.2.0"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/UmairBaig8/tapy/releases/download/v0.1.0/tapy-aarch64-apple-darwin.tar.gz"
-      sha256 "d16c6a55e717b06a70f2933863f804f806986043e249c816f48f49cc0838d0dd"
+      url "https://github.com/UmairBaig8/tapy/releases/download/v0.2.0/tapy-aarch64-apple-darwin.tar.gz"
+      sha256 "2f77f904fae8f4ea678d07e00a2b1c562961d3c300deee0999a0d8a5cf83817a"
     else
-      url "https://github.com/UmairBaig8/tapy/releases/download/v0.1.0/tapy-x86_64-apple-darwin.tar.gz"
-      sha256 "641c988458c7efa95dea87a9b540164e7f53b4f64e0309015c3d4378b98f3bd7"
+      url "https://github.com/UmairBaig8/tapy/releases/download/v0.2.0/tapy-x86_64-apple-darwin.tar.gz"
+      sha256 "37083392fc20121b3fe08b546ec7b02339acb97d4d0e8e22b7787188768f7df1"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://github.com/UmairBaig8/tapy/releases/download/v0.1.0/tapy-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "09a46717c8cc2d8b001c53f7832d4ed3c6b31028fe75d7d80d32bb67feb086ac"
+      url "https://github.com/UmairBaig8/tapy/releases/download/v0.2.0/tapy-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "de8feb8c9ab1bd99a34af2aea19437df12846310343ce93c9f34513fcffdff67"
     else
-      url "https://github.com/UmairBaig8/tapy/releases/download/v0.1.0/tapy-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "8223622c0f4e49842c672cf08d700e7474f5563f23ebb074f127b4a15b2390af"
+      url "https://github.com/UmairBaig8/tapy/releases/download/v0.2.0/tapy-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "3216f480ea504a381bc8434619f9a1cce44d52182d773e553bf252fe3d6b16d9"
     end
   end
 
   def install
     bin.install "tapy"
+  end
+
+  def caveats
+    <<~EOS
+      Get started in seconds:
+        tapy setup               # detect installed AI brains & configure routing
+        tapy dock                # launch macOS Menu Bar + floating sidecar (⌘⇧T)
+        tapy dock --autostart    # start automatically on login (macOS)
+    EOS
   end
 
   test do
