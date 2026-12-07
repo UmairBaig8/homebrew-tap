@@ -1,26 +1,26 @@
 class Tapy < Formula
-  desc "Universal zero-config Rust wiretap, 0 ms safety gate, and 27-driver sidecar agent"
+  desc "Universal zero-config Rust wiretap, Shadow Git undo, 0-byte SQLite CoW & 27+ driver sidecar"
   homepage "https://umairbaig8.github.io/tapy/"
-  version "0.3.0"
+  version "0.4.0"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/UmairBaig8/tapy/releases/download/v0.3.0/tapy-aarch64-apple-darwin.tar.gz"
-      sha256 "6d3a3b8c407f465d34f71b098adb87185d85bbb082d2b6728524d47c896d91a2"
+      url "https://github.com/UmairBaig8/tapy/releases/download/v0.4.0/tapy-aarch64-apple-darwin.tar.gz"
+      sha256 "97e7375f3c3eab890a203ad06c97c0ce5f77ccf28e518550a0763c610b849b12"
     else
-      url "https://github.com/UmairBaig8/tapy/releases/download/v0.3.0/tapy-x86_64-apple-darwin.tar.gz"
-      sha256 "71f8e27d010be87d2c2aee610a8650bab80bc8975be484195f9d765eb8a61fa3"
+      url "https://github.com/UmairBaig8/tapy/releases/download/v0.4.0/tapy-x86_64-apple-darwin.tar.gz"
+      sha256 "fa178e4c6da23663ab77cbf04c68b72a6276def7dcbdc328e1067d0bb046919f"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://github.com/UmairBaig8/tapy/releases/download/v0.3.0/tapy-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "3012d44517f3a0fe59b9adca1ac3fce982083663a9e6aec39ef661e5c44ba6d6"
+      url "https://github.com/UmairBaig8/tapy/releases/download/v0.4.0/tapy-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "a2df302cacc4ddfc94d1c808124812303d73f27406b0d5e748f686e98097b206"
     else
-      url "https://github.com/UmairBaig8/tapy/releases/download/v0.3.0/tapy-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "998321682a9cc58e45896ad12f8d6abb0e9eade2b6d5c532ff2d0c7631ddc153"
+      url "https://github.com/UmairBaig8/tapy/releases/download/v0.4.0/tapy-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "1bbad39794a5c1ee7529776ec84f9a6ff37f30add54d3a2725435d9ea233f3bb"
     end
   end
 
@@ -31,9 +31,10 @@ class Tapy < Formula
   def caveats
     <<~EOS
       Get started in seconds:
+        tapy demo list           # explore 10 SHA-256 verified live demos
         tapy tap                 # scan MCP servers, coding agents & open local ports
         tapy tap on              # wrap Claude Code, Cursor, Gemini, AGY & MCPs (.tapy.bak)
-        tapy setup               # detect installed AI brains & configure routing
+        tapy drivers search      # install verified community TOML drivers on demand
         tapy dock                # launch macOS Menu Bar + floating sidecar (⌘⇧T)
     EOS
   end
