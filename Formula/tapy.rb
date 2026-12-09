@@ -1,26 +1,26 @@
 class Tapy < Formula
   desc "Universal zero-config Rust wiretap, Shadow Git undo, 0-byte SQLite CoW & 27+ driver sidecar"
   homepage "https://umairbaig8.github.io/tapy/"
-  version "0.4.0"
+  version "0.4.2"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/UmairBaig8/tapy/releases/download/v0.4.0/tapy-aarch64-apple-darwin.tar.gz"
-      sha256 "97e7375f3c3eab890a203ad06c97c0ce5f77ccf28e518550a0763c610b849b12"
+      url "https://github.com/UmairBaig8/tapy/releases/download/v0.4.2/tapy-aarch64-apple-darwin.tar.gz"
+      sha256 "75d31efe3c8d44b828a1337580142c865b9b338626d3d6c36f914b72dea02f49"
     else
-      url "https://github.com/UmairBaig8/tapy/releases/download/v0.4.0/tapy-x86_64-apple-darwin.tar.gz"
-      sha256 "fa178e4c6da23663ab77cbf04c68b72a6276def7dcbdc328e1067d0bb046919f"
+      url "https://github.com/UmairBaig8/tapy/releases/download/v0.4.2/tapy-x86_64-apple-darwin.tar.gz"
+      sha256 "6b6ab24a6377a0d0e71a3c53550ea3e2f540fae332e7f02a520abc51dc774dfd"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://github.com/UmairBaig8/tapy/releases/download/v0.4.0/tapy-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "a2df302cacc4ddfc94d1c808124812303d73f27406b0d5e748f686e98097b206"
+      url "https://github.com/UmairBaig8/tapy/releases/download/v0.4.2/tapy-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "7bd269d62a04b64ba25016aaa7204397bc88e8f22d5b91952e89250330a1009a"
     else
-      url "https://github.com/UmairBaig8/tapy/releases/download/v0.4.0/tapy-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "1bbad39794a5c1ee7529776ec84f9a6ff37f30add54d3a2725435d9ea233f3bb"
+      url "https://github.com/UmairBaig8/tapy/releases/download/v0.4.2/tapy-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "348eb38525729380b2fc4c034238d1f3058cf497f200489414f441705c6863c1"
     end
   end
 
